@@ -1,3 +1,5 @@
+virtualStoreType: project
+
 minimumReleaseAgeExclude:
   - "@chat-adapter/*"
   - "@ai-sdk/*"
@@ -7,7 +9,8 @@ minimumReleaseAgeExclude:
   - chat
   - eve
   - workflow
+  - nitro@3.0.26123000
 
-ignoredOptionalDependencies:
-  - "@mongodb-js/zstd"
-  - "node-liblzma"
+overrides:
+  "@mongodb-js/zstd:optional": "-"
+  "node-liblzma:optional": "-"
